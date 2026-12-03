@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.2.0](https://github.com/mahmoud-nb/surge.ui/compare/v4.1.0...v4.2.0) (2026-12-03)
+
+
+### ✨ Features
+
+* plugin à la carte, CSS par composant et correctifs des retours sur 4.1.0 ([a1b13bb](https://github.com/mahmoud-nb/surge.ui/commit/a1b13bb45376e41406cbdfd8d8360e638a555a3a))
+
+
+### 📚 Documentation
+
+* toutes les props documentées, vérification stricte ([4d2a068](https://github.com/mahmoud-nb/surge.ui/commit/4d2a0689c041611e158d4593e5fca4bd7d0c3ca5))
+
+
+### 🐛 Bug Fixes
+
+* **docs:** barre latérale sous l'en-tête, sa barre de défilement ne passe plus dessous ([5b437fa](https://github.com/mahmoud-nb/surge.ui/commit/5b437fa96f07c341d32be9949ad0f8ff8ca63025))
+* **docs:** le menu mobile de l'en-tête s'ouvre de nouveau ([9826d15](https://github.com/mahmoud-nb/surge.ui/commit/9826d1533b2ee815d1f7614b362e087332202917))
+* remove emoji ([22f4f3c](https://github.com/mahmoud-nb/surge.ui/commit/22f4f3c4a9ec134d5fe52f4afb980af357e58078))
+* **types:** props sans effet marquées obsolètes ([c9f75e5](https://github.com/mahmoud-nb/surge.ui/commit/c9f75e50f706083e0607131f28c57b1fd16fc71e))
+
 ## [4.1.0](https://github.com/mahmoud-nb/surge.ui/compare/v4.0.0...v4.1.0) (2026-11-27)
 
 
