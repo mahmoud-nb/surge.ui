@@ -3,7 +3,7 @@
 The `Heading` component provides a consistent and flexible way to render typographic titles across the design system.  
 It supports different heading levels (`h1`–`h6`) or custom tags, while maintaining a unified visual style.
 
-## ✨ Features
+## Features
 
 - Supports HTML heading levels: `h1` to `h6`
 - Can render any HTML tag via the `as` prop (`div`, `span`, etc.)
@@ -11,7 +11,7 @@ It supports different heading levels (`h1`–`h6`) or custom tags, while maintai
 - Works with both light and dark themes
 - Fully compatible with RTL layouts
 
-## 🚀 Usage
+## Usage
 
 ### Basic Example
 
