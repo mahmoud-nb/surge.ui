@@ -3,7 +3,7 @@
 The `Panel` component provides a structured and accessible container to group semantically related content.  
 It can be rendered as either a `<section>` or a `<div>`, and includes dedicated slots for the header, main content, and footer.
 
-## ✨ Features
+## Features
 
 - Rendered as `<section>` or `<div>`
 - Provides `head`, `default`, and `footer` slots
@@ -12,7 +12,7 @@ It can be rendered as either a `<section>` or a `<div>`, and includes dedicated 
 - Compliant with WCAG 2.1 AA accessibility standards
 - Supports ARIA roles and accessible titles
 
-## 🚀 Usage examples
+## Usage examples
 
 ### Basic example
 

@@ -3,7 +3,7 @@
 Le composant `Panel` fournit un conteneur structuré et accessible pour regrouper du contenu sémantiquement cohérent.  
 Il peut être rendu sous forme de `<section>` ou de `<div>` selon le contexte, et inclut des slots dédiés pour la tête, le contenu principal et le pied.
 
-## ✨ Fonctionnalités
+## Fonctionnalités
 
 - Rendu sous `<section>` ou `<div>`
 - Fournit des slots `head`, `default` et `footer`
